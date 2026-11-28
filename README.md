@@ -4,6 +4,8 @@
 
 This repository collects my work on Naslund's crossing problem: the rank of the "swap" (flip) tensor when only two kinds of rank-one pieces are allowed. It contains links to the papers (all on Zenodo with DOIs), notes on reproducibility, and a running record of open questions.
 
+Progress on this problem feeds into lower bounds for non-commutative circuits, a classical route in circuit complexity.
+
 ## The problem
 
 Let \( F_N \) be the order-4 tensor on \([N]^4\) given by
@@ -17,13 +19,13 @@ Let \( F_N \) be the order-4 tensor on \([N]^4\) given by
 
 A crossing decomposition writes \( F_N = X + Y \), where \( X \) is a sum of \( r \) products \( a(i,j)\cdot b(k,l) \) and \( Y \) is a sum of \( c \) products \( a(i,k)\cdot b(j,l) \). The crossing rank \( P(N) \) is the smallest possible \( r + c \). The border crossing rank \( \underline{P}(N) \) is the same quantity when \( F_N \) only has to be a limit of such sums.
 
-Naslund asked whether this rank grows faster than linearly, i.e. whether it is at least \( N^{1+\varepsilon} \) for some \( \varepsilon > 0 \). See Naslund's problem list (Problem 12), as restated in T. Karam, *The interplay between bounded ranks of tensors arising from partitions*, arXiv:2310.11356, Question 1.2.
+Naslund asked whether this rank grows faster than linearly, i.e. whether it is at least \( N^{1+\varepsilon} \) for some \( \varepsilon > 0 \). See E. Naslund, open problem list, Problem 12 (Journal of Combinatorial Theory, Series A, 2020), as restated in T. Karam, *The interplay between bounded ranks of tensors arising from partitions*, arXiv:2310.11356, Question 1.2.
 
 ## Papers
 
 | # | Title / description | DOI | Main result |
 |---|---------------------|-----|-------------|
-| 1 | Exact determination of \( P(5) = 11 \) | [10.5281/zenodo.24490591](https://doi.org/10.5281/zenodo.24490591) | Exact crossing rank \( P(5) = 11 \). |
+| 1 | Exact determination of \( P(5) = 11 \) | [10.5281/zenodo.24490591](https://doi.org/10.5281/zenodo.24490591) | Exact crossing rank \( P(5) = 11 \) (characteristic 0). |
 | 2 | Splitting the swap, II | [10.5281/zenodo.24515799](https://doi.org/10.5281/zenodo.24515799) | Rank trade-off curves, explicit constructions, and \( P(6) \le 14 \). |
 | 3 | Uniform lower bound paper (v2, crediting Rossman–Zhu) | [10.5281/zenodo.24524131](https://doi.org/10.5281/zenodo.24524131) | Uniform lower bound \( 2N-2 \) (stronger for larger \( N \)); pins \( P(8) = 16 \). (v1: [10.5281/zenodo.24522729](https://doi.org/10.5281/zenodo.24522729)) |
 | 3a | Companion archive (master draft, version history, reviews, notes) | [10.5281/zenodo.24522393](https://doi.org/10.5281/zenodo.24522393) | Full research record, including superseded attempts and adversarial reviews. |
@@ -31,6 +33,10 @@ Naslund asked whether this rank grows faster than linearly, i.e. whether it is a
 | 5 | Border crossing rank paper | [10.5281/zenodo.24583539](https://doi.org/10.5281/zenodo.24583539) | Results on border crossing rank, including \( 8 \le \underline{P}(5) \le 9 \). |
 
 All papers are preprints on Zenodo (not yet human-refereed). Search by ORCID for the latest versions.
+
+## What is not claimed
+
+These results do not resolve Naslund's open question (whether \( P(N) \) is superlinear). They improve known linear coefficients and establish exact values for small \( N \). The connection to circuit complexity is through non-commutative circuit lower bounds; no claim is made about separating P from NP.
 
 ## Work in progress (not yet proved)
 
@@ -51,9 +57,9 @@ Questions, corrections and collaboration are welcome; please open a Discussion o
 
 ## Related work
 
-- E. Naslund, open problem list, Problem 12 (J. Comb. Theory Ser. A, 2020).
+- E. Naslund, open problem list, Problem 12 (Journal of Combinatorial Theory, Series A, 2020).
 - T. Karam, arXiv:2310.11356, Question 1.2.
-- Recent linear improvements (e.g. Singh et al.).
+- Recent linear improvements (Singh).
 
 ---
 
