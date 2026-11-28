@@ -1,53 +1,60 @@
-# Naslund's Crossing Problem: Uniform Lower Bounds and Related Results
+# Naslund's crossing problem — papers, data and code
 
-This repository collects results on **Naslund's Crossing Problem** (from Problem 12 in *Journal of Combinatorial Theory, Series A*, 2020), which concerns the minimum number of rank-1 tensors (under restricted bipartitions) needed to express a certain crossing tensor.
+**Evan Green** · ORCID [0009-0008-8898-4636](https://orcid.org/0009-0008-8898-4636)
 
-## Key Results
+This repository collects my work on Naslund's crossing problem: the rank of the "swap" (flip) tensor when only two kinds of rank-one pieces are allowed. It contains links to the papers (all on Zenodo with DOIs), notes on reproducibility, and a running record of open questions.
 
-These preprints (developed with AI assistance, not yet human-refereed; verification via Lean/Python scripts) improve known bounds significantly.
+## The problem
 
-### Papers on Zenodo
+Let \( F_N \) be the order-4 tensor on \([N]^4\) given by
 
-1. **Splitting the Swap, I: Exact determination of P(5) = 11**  
-   DOI: [to be updated / see Zenodo for ORCID 0009-0008-8898-4636]  
-   Posted: November 24, 2026  
-   Shows P(5) = 11 exactly.
+\[ F_N(i, j, k, l) = 1 \text{ if } i = l \text{ and } j = k, \text{ and } 0 \text{ otherwise} \]
 
-2. **Splitting the Swap, II: Rank trade-off curves, explicit constructions, and P(6) ≤ 14**  
-   DOI: 10.5281/zenodo.24515799 (example; check full series)  
-   Posted: November 24, 2026  
-   Maps trade-off curves; upper bound P(6) ≤ 14.
+(the swap tensor). Consider two "crossing" ways of splitting the four indices into pairs:
 
-3. **Uniform Lower Bound: 2N-2 (and stronger for larger N)**  
-   Posted: November 25, 2026  
-   Proves a uniform lower bound of 2N-2 for all N, 2N-1 for N≥4, and 2N for N≥5. Combined with known constructions, this pins P(8) = 16 exactly. This roughly doubles prior linear coefficients (e.g., Singh's ≈1.37N).  
-   Novel ingredient: coupled coefficient identities that activate near the 2N barrier.
+- cut 1: \(\{i, j\} \mid \{k, l\}\)
+- cut 2: \(\{i, k\} \mid \{j, l\}\)
 
-4. **Development Archive**  
-   Contains 25 draft versions, 14 AI-generated adversarial review reports, Lean and Python verification scripts, and a log of superseded arguments/errors.
+A crossing decomposition writes \( F_N = X + Y \), where \( X \) is a sum of \( r \) products \( a(i,j)\cdot b(k,l) \) and \( Y \) is a sum of \( c \) products \( a(i,k)\cdot b(j,l) \). The crossing rank \( P(N) \) is the smallest possible \( r + c \). The border crossing rank \( \underline{P}(N) \) is the same quantity when \( F_N \) only has to be a limit of such sums.
 
-**Author:** Evan Green (ORCID: 0009-0008-8898-4636)  
-Search Zenodo by ORCID for the full set of DOIs and latest versions.
+Naslund asked whether this rank grows faster than linearly, i.e. whether it is at least \( N^{1+\varepsilon} \) for some \( \varepsilon > 0 \). See Naslund's problem list (Problem 12), as restated in T. Karam, *The interplay between bounded ranks of tensors arising from partitions*, arXiv:2310.11356, Question 1.2.
 
-## Why this matters
+## Papers
 
-Naslund's problem is a concrete tensor-rank question. Progress here feeds into circuit complexity lower bounds (especially non-commutative circuits), which is one of the classic routes toward separating P from NP. A superlinear (or even stronger linear) bound on the crossing number translates into circuit lower bounds.
+| # | Title / description | DOI | Main result |
+|---|---------------------|-----|-------------|
+| 1 | Exact determination of \( P(5) = 11 \) | [10.5281/zenodo.24490591](https://doi.org/10.5281/zenodo.24490591) | Exact crossing rank \( P(5) = 11 \). |
+| 2 | Splitting the swap, II | [10.5281/zenodo.24515799](https://doi.org/10.5281/zenodo.24515799) | Rank trade-off curves, explicit constructions, and \( P(6) \le 14 \). |
+| 3 | Uniform lower bound paper (v2, crediting Rossman–Zhu) | [10.5281/zenodo.24524131](https://doi.org/10.5281/zenodo.24524131) | Uniform lower bound \( 2N-2 \) (stronger for larger \( N \)); pins \( P(8) = 16 \). (v1: [10.5281/zenodo.24522729](https://doi.org/10.5281/zenodo.24522729)) |
+| 3a | Companion archive (master draft, version history, reviews, notes) | [10.5281/zenodo.24522393](https://doi.org/10.5281/zenodo.24522393) | Full research record, including superseded attempts and adversarial reviews. |
+| 4 | Rank-method barriers for Naslund's crossing problem | [10.5281/zenodo.24539035](https://doi.org/10.5281/zenodo.24539035) | Barriers showing which rank methods cannot exceed certain bounds. |
+| 5 | Border crossing rank paper | [10.5281/zenodo.24583539](https://doi.org/10.5281/zenodo.24583539) | Results on border crossing rank, including \( 8 \le \underline{P}(5) \le 9 \). |
 
-Prior best published improvements were modest linear factors; these results push closer to the trivial upper bound of ~2N.
+All papers are preprints on Zenodo (not yet human-refereed). Search by ORCID for the latest versions.
 
-## Verification
+## Work in progress (not yet proved)
 
-- Exact-arithmetic scripts and Lean formalization checks (building on related work).  
-- Development archive documents the adversarial review process.
+- Border rank at \( N = 5 \): is \( \underline{P}(5) \) equal to 8 or 9? The only splits not excluded by a topological (Chern-class) argument are (3,5) and (1,7).
+- Numerical experiments with calibrated optimisers find the known 9-term (3,6) degeneration from random starts. The best (3,5) attempt so far stops at an operator-norm residual of about 0.79, which points toward 9. This is numerical evidence, not a proof.
 
-## Related Work
+## How this work was done (AI use)
 
-- Naslund (2020), J. Comb. Theory A, Problem 12.  
-- Recent AI-assisted improvements (e.g., Singh et al. on alphaXiv, ~1.37N bounds).  
-- Broader context: tensor methods in circuit complexity, P vs NP.
+This research was carried out with substantial assistance from AI systems: Anthropic's Claude (computation, independent verification and adversarial review) and OpenAI's ChatGPT (as a second, independent researcher). Every result marked as proved has been checked independently, and the papers record what was verified and how. All errors are my own.
 
-**Note:** These are preprints. Feedback, independent verification, and citations welcome. Contact via GitHub or the ORCID profile.
+## Citing
+
+Please cite the specific paper by its DOI (see the table above).
+
+## Contact
+
+Questions, corrections and collaboration are welcome; please open a Discussion or issue in this repository.
+
+## Related work
+
+- E. Naslund, open problem list, Problem 12 (J. Comb. Theory Ser. A, 2020).
+- T. Karam, arXiv:2310.11356, Question 1.2.
+- Recent linear improvements (e.g. Singh et al.).
 
 ---
 
-*Repository created to increase visibility of these Zenodo deposits outside the main Zenodo search index.*
+*Repository created to improve discoverability of these Zenodo deposits.*
