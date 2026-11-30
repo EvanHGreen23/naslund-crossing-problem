@@ -28,9 +28,10 @@ Naslund asked whether this rank grows faster than linearly, i.e. whether it is a
 | 1 | Exact determination of \( P(5) = 11 \) | [10.5281/zenodo.24490591](https://doi.org/10.5281/zenodo.24490591) | Exact crossing rank \( P(5) = 11 \) (characteristic 0). |
 | 2 | Splitting the swap, II | [10.5281/zenodo.24515799](https://doi.org/10.5281/zenodo.24515799) | Rank trade-off curves, explicit constructions, and \( P(6) \le 14 \). |
 | 3 | Uniform lower bound paper (v2, crediting Rossman–Zhu) | [10.5281/zenodo.24524131](https://doi.org/10.5281/zenodo.24524131) | Uniform lower bound \( 2N-2 \) (stronger for larger \( N \)); pins \( P(8) = 16 \). (v1: [10.5281/zenodo.24522729](https://doi.org/10.5281/zenodo.24522729)) |
-| 3a | Companion archive (master draft, version history, reviews, notes) | [10.5281/zenodo.24522393](https://doi.org/10.5281/zenodo.24522393) | Full research record, including superseded attempts and adversarial reviews. |
+| 3a | Companion archive (master draft, version history, reviews, notes) | [10.5281/zenodo.24522392](https://doi.org/10.5281/zenodo.24522392) | Full research record, including superseded attempts and adversarial reviews. |
 | 4 | Rank-method barriers for Naslund's crossing problem | [10.5281/zenodo.24539035](https://doi.org/10.5281/zenodo.24539035) | Barriers showing which rank methods cannot exceed certain bounds. |
-| 5 | Border crossing rank paper | [10.5281/zenodo.24583539](https://doi.org/10.5281/zenodo.24583539) | Results on border crossing rank, including \( 8 \le \underline{P}(5) \le 9 \). |
+| 5 | Border crossing rank paper | [10.5281/zenodo.24583539](https://doi.org/10.5281/zenodo.24583539) | Results on border crossing rank, including \( \underline{P}(N) \ge 2N-2 \) and \( 8 \le \underline{P}(5) \le 9 \). |
+| 6 | Research record (working notes, AI development journal, review reports, exact certificates and verifiers), 21–30 Nov 2026 | [10.5281/zenodo.24522392](https://doi.org/10.5281/zenodo.24522392) (all versions); [10.5281/zenodo.24691491](https://doi.org/10.5281/zenodo.24691491) (this version V31) | Companion archive snapshot: working notes, AI journal, reviews, certificates and verifiers. |
 
 All papers are preprints on Zenodo (not yet human-refereed). Search by ORCID for the latest versions.
 
@@ -40,7 +41,7 @@ These results do not resolve Naslund's open question (whether \( P(N) \) is supe
 
 ## Work in progress (not yet proved)
 
-- Border rank at \( N = 5 \): is \( \underline{P}(5) \) equal to 8 or 9? The only splits not excluded by a topological (Chern-class) argument are (3,5) and (1,7).
+- Border rank: \( 8 \le \underline{P}(5) \le 9 \); the only open case is type (3,5). Unresolved.
 - Numerical experiments with calibrated optimisers find the known 9-term (3,6) degeneration from random starts. The best (3,5) attempt so far stops at an operator-norm residual of about 0.79, which points toward 9. This is numerical evidence, not a proof.
 
 ## How this work was done (AI use)
