@@ -31,7 +31,8 @@ Naslund asked whether this rank grows faster than linearly, i.e. whether it is a
 | 3a | Companion archive (master draft, version history, reviews, notes) | [10.5281/zenodo.24522392](https://doi.org/10.5281/zenodo.24522392) | Full research record, including superseded attempts and adversarial reviews. |
 | 4 | Rank-method barriers for Naslund's crossing problem | [10.5281/zenodo.24539035](https://doi.org/10.5281/zenodo.24539035) | Barriers showing which rank methods cannot exceed certain bounds. |
 | 5 | Border crossing rank paper | [10.5281/zenodo.24583539](https://doi.org/10.5281/zenodo.24583539) | Results on border crossing rank, including \( \underline{P}(N) \ge 2N-2 \) and \( 8 \le \underline{P}(5) \le 9 \). |
-| 6 | Research record (working notes, AI development journal, review reports, exact certificates and verifiers), 21–30 Nov 2026 | [10.5281/zenodo.24522392](https://doi.org/10.5281/zenodo.24522392) (all versions); [10.5281/zenodo.24691491](https://doi.org/10.5281/zenodo.24691491) (this version V31) | Companion archive snapshot: working notes, AI journal, reviews, certificates and verifiers. |
+| 6 | Formal statement of Conjecture 1 (Naslund's crossing problem) | [10.5281/zenodo.24733068](https://doi.org/10.5281/zenodo.24733068) | Precise, dated, citable formal statement of the main open conjecture. |
+| 7 | Research record (working notes, AI development journal, review reports, exact certificates and verifiers), 21–30 Nov 2026 | [10.5281/zenodo.24522392](https://doi.org/10.5281/zenodo.24522392) (all versions); [10.5281/zenodo.24691491](https://doi.org/10.5281/zenodo.24691491) (this version V31) | Companion archive snapshot: working notes, AI journal, reviews, certificates and verifiers. |
 
 All papers are preprints on Zenodo (not yet human-refereed). Search by ORCID for the latest versions.
 
