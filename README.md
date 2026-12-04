@@ -33,6 +33,7 @@ Naslund asked whether this rank grows faster than linearly, i.e. whether it is a
 | 5 | Border crossing rank paper | [10.5281/zenodo.24583539](https://doi.org/10.5281/zenodo.24583539) | Results on border crossing rank, including \( \underline{P}(N) \ge 2N-2 \) and \( 8 \le \underline{P}(5) \le 9 \). |
 | 6 | Formal statement of Conjecture 1 (Naslund's crossing problem) | [10.5281/zenodo.24733068](https://doi.org/10.5281/zenodo.24733068) | Precise, dated, citable formal statement of the main open conjecture. |
 | 7 | Research record (working notes, AI development journal, review reports, exact certificates and verifiers), 21–30 Nov 2026 | [10.5281/zenodo.24522392](https://doi.org/10.5281/zenodo.24522392) (all versions); [10.5281/zenodo.24691491](https://doi.org/10.5281/zenodo.24691491) (this version V31) | Companion archive snapshot: working notes, AI journal, reviews, certificates and verifiers. |
+| 8 | An inverse-core theorem for border crossing decompositions of the 5 × 5 swap tensor | [10.5281/zenodo.24847772](https://doi.org/10.5281/zenodo.24847772) | Inverse-core theorem: along every (3,5) approximation the inverse crossed cores stay bounded with limit rank ≤1, so at least two crossed singular values diverge. Confirms 8 ≤ \( \underline{P}(5) \) ≤ 9; Conjecture 1 (\( \underline{P}(5) = 9 \)) remains open. |
 
 All papers are preprints on Zenodo (not yet human-refereed). Search by ORCID for the latest versions.
 
